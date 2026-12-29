@@ -1,0 +1,26 @@
+COMO OBTENER EL APK USANDO SOLO TU CELULAR ANDROID
+
+Este ZIP incluye una compilacion automatica en la nube mediante GitHub Actions.
+No necesitas instalar Android Studio en el celular.
+
+1. En el navegador del celular abre https://github.com/ y crea una cuenta o inicia sesion.
+2. Pulsa el signo + y crea un repositorio nuevo. Nombre sugerido: CampoTiroOffline.
+   Puedes dejarlo Public (publico) para que la configuracion sea mas sencilla.
+3. Descomprime este ZIP en tu celular con la app Archivos.
+4. En el repositorio de GitHub, usa Add file > Upload files y sube TODO el contenido
+   de la carpeta del proyecto, incluyendo la carpeta oculta .github y su contenido.
+   Importante: build.gradle, settings.gradle y la carpeta app deben quedar en la raiz.
+5. Confirma la subida con Commit changes.
+6. En el repositorio, abre la pestaña Actions.
+7. Selecciona "Compilar APK Android" y pulsa "Run workflow" si no se inicia solo.
+8. Espera a que termine con una marca verde. Abre esa ejecucion y baja hasta Artifacts.
+9. Descarga "CampoTiroOffline-APK". GitHub lo entrega como ZIP.
+10. Abre ese ZIP descargado y extrae app-debug.apk. Ese es el APK que puedes instalar.
+
+Si GitHub muestra un error, comparte una captura de la pantalla del error para ayudarte.
+
+NOTAS:
+- La compilacion requiere Internet; el juego instalado funciona sin conexion.
+- El APK generado es una version debug para pruebas.
+- Antes de instalar, Android puede pedir permiso para instalar apps desde el navegador
+  o desde Archivos. Activa ese permiso solo para la app que estas usando y luego instala.

@@ -1,0 +1,6 @@
+Campo de Entrenamiento Offline - Proyecto Godot 4
+
+Abre esta carpeta con Godot 4. Usa renderer Compatibility para móviles.
+Controles PC: WASD/flechas para moverse, ratón para mirar, botón Disparar en pantalla.
+Android: joystick izquierdo, arrastra el lado derecho para mirar, botones Disparar y Saltar.
+Este archivo contiene el proyecto fuente, no un APK compilado. Para crear APK se necesita Godot 4 y configurar la exportación Android.
